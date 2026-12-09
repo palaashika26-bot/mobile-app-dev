@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">basic</string>
+    <string name="buttonText">submit</string>
+    <string name="enter_word_1">Enter Word 1</string>
+</resources>
